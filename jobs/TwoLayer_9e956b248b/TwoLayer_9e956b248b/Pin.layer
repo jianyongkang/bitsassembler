@@ -1,0 +1,11 @@
+/* */
+id = 30; name = "Pin"; type = "Pin Layer"; source = "Origin";
+uid = "2a8f3fd674f045e8a6a9e96e3f8b7b1a";
+PrintingParams : {
+  PrintHead = "Inkjet printing"; Material = "16-BASE-CP12";
+  DropSpacing = 20; Step = 0.0; DispenseDirection = "Dispense_horizontal";
+};
+Graphs : {
+  Property : { position : { x = 0.000; y = 0.000; }; size : { width = 0.000; height = 0.000; }; };
+  Items = (  );
+};

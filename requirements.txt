@@ -1,0 +1,4 @@
+mcp>=1.27,<2
+Pillow>=11,<14
+pywin32>=311
+libconf==2.0.1

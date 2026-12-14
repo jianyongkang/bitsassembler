@@ -1,0 +1,4 @@
+interface:
+  display_name: "BitsAssembler · 启动准备"
+  short_description: "区分离线启动与实机初始化，核对气路、墨盒和装墨前提条件"
+  default_prompt: "用 $bitsassembler-startup 列出本次开机和装墨准备项，保持离线。"

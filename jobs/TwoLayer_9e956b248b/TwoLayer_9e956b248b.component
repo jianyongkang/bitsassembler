@@ -1,0 +1,9 @@
+/* Offline geometry */
+name = "TwoLayer_9e956b248b";
+uid = "04c97b460a3c492e8a6676d3bcf4f0e2";
+LastEditTime = "2026-12-14 16:32:17";
+LayerInfo : {
+  position : { x = 0.000; y = 0.000; }; size : { width = 8.100; height = 6.900; };
+  type = ["Display Layer", "Pin Layer", "Physical Layer", "Physical Layer"];
+};
+Layers = ( { id = 49; name = "Display"; type = "Display Layer"; source = "Origin"; position : { x = 0.000; y = 0.000; }; size : { width = 0.000; height = 0.000; }; }, { id = 30; name = "Pin"; type = "Pin Layer"; source = "Origin"; position : { x = 0.000; y = 0.000; }; size : { width = 0.000; height = 0.000; }; }, { id = 29; name = "IDE"; type = "Physical Layer"; source = "Origin"; position : { x = 0.000; y = 0.000; }; size : { width = 8.100; height = 6.900; }; }, { id = 28; name = "Pads"; type = "Physical Layer"; source = "Origin"; position : { x = 0.150; y = 0.600; }; size : { width = 7.800; height = 5.700; }; } );

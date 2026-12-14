@@ -1,0 +1,24 @@
+/* */
+id = 29; name = "IDE"; type = "Physical Layer"; source = "Origin";
+uid = "16297857d4364ad59eab7f5c6c2f4bcc";
+PrintingParams : {
+  PrintHead = "Inkjet printing"; Material = "16-BASE-CP12";
+  DropSpacing = 20; Step = 0.0; DispenseDirection = "Dispense_horizontal";
+};
+Graphs : {
+  Property : { position : { x = 0.000; y = 0.000; }; size : { width = 8.100; height = 6.900; }; };
+  Items = ( { shape = "GS_Rect"; polarity = "positive"; excellon = false; orient = 0.0; lineWidth = 0.0; position : { x = 0.000; y = 0.000; }; size : { width = 0.900; height = 6.900; }; type = "Pad_image"; id = 6; },
+{ shape = "GS_Rect"; polarity = "positive"; excellon = false; orient = 0.0; lineWidth = 0.0; position : { x = 7.200; y = 0.000; }; size : { width = 0.900; height = 6.900; }; type = "Pad_image"; id = 6; },
+{ shape = "GS_Rect"; polarity = "positive"; excellon = false; orient = 0.0; lineWidth = 0.0; position : { x = 0.900; y = 0.000; }; size : { width = 6.000; height = 0.300; }; type = "Pad_image"; id = 6; },
+{ shape = "GS_Rect"; polarity = "positive"; excellon = false; orient = 0.0; lineWidth = 0.0; position : { x = 1.200; y = 0.600; }; size : { width = 6.000; height = 0.300; }; type = "Pad_image"; id = 6; },
+{ shape = "GS_Rect"; polarity = "positive"; excellon = false; orient = 0.0; lineWidth = 0.0; position : { x = 0.900; y = 1.200; }; size : { width = 6.000; height = 0.300; }; type = "Pad_image"; id = 6; },
+{ shape = "GS_Rect"; polarity = "positive"; excellon = false; orient = 0.0; lineWidth = 0.0; position : { x = 1.200; y = 1.800; }; size : { width = 6.000; height = 0.300; }; type = "Pad_image"; id = 6; },
+{ shape = "GS_Rect"; polarity = "positive"; excellon = false; orient = 0.0; lineWidth = 0.0; position : { x = 0.900; y = 2.400; }; size : { width = 6.000; height = 0.300; }; type = "Pad_image"; id = 6; },
+{ shape = "GS_Rect"; polarity = "positive"; excellon = false; orient = 0.0; lineWidth = 0.0; position : { x = 1.200; y = 3.000; }; size : { width = 6.000; height = 0.300; }; type = "Pad_image"; id = 6; },
+{ shape = "GS_Rect"; polarity = "positive"; excellon = false; orient = 0.0; lineWidth = 0.0; position : { x = 0.900; y = 3.600; }; size : { width = 6.000; height = 0.300; }; type = "Pad_image"; id = 6; },
+{ shape = "GS_Rect"; polarity = "positive"; excellon = false; orient = 0.0; lineWidth = 0.0; position : { x = 1.200; y = 4.200; }; size : { width = 6.000; height = 0.300; }; type = "Pad_image"; id = 6; },
+{ shape = "GS_Rect"; polarity = "positive"; excellon = false; orient = 0.0; lineWidth = 0.0; position : { x = 0.900; y = 4.800; }; size : { width = 6.000; height = 0.300; }; type = "Pad_image"; id = 6; },
+{ shape = "GS_Rect"; polarity = "positive"; excellon = false; orient = 0.0; lineWidth = 0.0; position : { x = 1.200; y = 5.400; }; size : { width = 6.000; height = 0.300; }; type = "Pad_image"; id = 6; },
+{ shape = "GS_Rect"; polarity = "positive"; excellon = false; orient = 0.0; lineWidth = 0.0; position : { x = 0.900; y = 6.000; }; size : { width = 6.000; height = 0.300; }; type = "Pad_image"; id = 6; },
+{ shape = "GS_Rect"; polarity = "positive"; excellon = false; orient = 0.0; lineWidth = 0.0; position : { x = 1.200; y = 6.600; }; size : { width = 6.000; height = 0.300; }; type = "Pad_image"; id = 6; } );
+};

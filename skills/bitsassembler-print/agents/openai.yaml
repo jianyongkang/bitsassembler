@@ -1,0 +1,4 @@
+interface:
+  display_name: "BitsAssembler · 作业预检"
+  short_description: "核对图层、墨水、喷头与基底设置，区分文件证据和现场待测项"
+  default_prompt: "用 $bitsassembler-print 核对这份作业的材料、清洗开关、基底和层序。"

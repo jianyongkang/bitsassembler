@@ -1,0 +1,11 @@
+/* */
+id = 28; name = "Pads"; type = "Physical Layer"; source = "Origin";
+uid = "67894ca5cde24fcd885c47ea364f90cf";
+PrintingParams : {
+  PrintHead = "Inkjet printing"; Material = "16-Test";
+  DropSpacing = 30; Step = 0.0; DispenseDirection = "Dispense_horizontal";
+};
+Graphs : {
+  Property : { position : { x = 0.150; y = 0.600; }; size : { width = 7.800; height = 5.700; }; };
+  Items = (  );
+};

@@ -1,0 +1,4 @@
+interface:
+  display_name: "BitsAssembler · 清洗换墨"
+  short_description: "读取墨水文件清洗配置，区分同墨续用、换专用墨盒和复用墨路"
+  default_prompt: "用 $bitsassembler-clean 检查本机清洗开关，并说明换墨时怎样处理墨囊和喷头。"

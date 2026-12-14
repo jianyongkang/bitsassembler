@@ -1,0 +1,4 @@
+interface:
+  display_name: "BitsAssembler · 全流程"
+  short_description: "从原厂软件设计到清洗、校准和收尾，生成有手册依据的作业单"
+  default_prompt: "用 $bitsassembler 规划这次喷墨实验，先核实软件状态和墨水文件，再给出全流程作业单。"

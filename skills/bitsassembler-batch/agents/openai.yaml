@@ -1,0 +1,4 @@
+interface:
+  display_name: "BitsAssembler · 批量实验"
+  short_description: "为参数扫描准备多组器件文件，保留每个样本的条件和作业编号"
+  default_prompt: "用 $bitsassembler-batch 生成三组线宽测试文件，建立样本与作业号的对应表。"
