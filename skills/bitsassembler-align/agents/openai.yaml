@@ -1,4 +1,0 @@
-interface:
-  display_name: "BitsAssembler · 测试与校准"
-  short_description: "依据测试图和墨滴观测判读连续喷孔，梳理喷孔与相机校准顺序"
-  default_prompt: "用 $bitsassembler-align 检查这张喷孔测试图，列出可用孔与套准待核实项。"

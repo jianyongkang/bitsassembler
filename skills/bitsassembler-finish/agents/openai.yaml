@@ -1,4 +1,0 @@
-interface:
-  display_name: "BitsAssembler · 收尾保存"
-  short_description: "区分完成、停止和异常中断，整理喷头清洁、墨盒保存及停机事项"
-  default_prompt: "用 $bitsassembler-finish 给出此次打印结束后的清洁与长期停用记录表。"

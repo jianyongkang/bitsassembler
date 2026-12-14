@@ -13,7 +13,7 @@ import win32gui as g
 import win32process as proc
 import pywintypes
 from design import JOBS, Design, Stack, create, read_job
-from workflow import DOCUMENTS, normalize
+from profiles import DOCUMENTS, normalize
 
 ctypes.windll.user32.SetProcessDPIAware()
 ROOT = Path(__file__).resolve().parent

@@ -1,0 +1,4 @@
+interface:
+  display_name: "BitsAssembler · 配置核对"
+  short_description: "只读对比设计文件、图层属性、墨水配置和原厂软件库中的副本"
+  default_prompt: "用 $bitsassembler-profiles 核对这个 job 的图层和材料配置，不改当前窗口。"

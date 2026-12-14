@@ -6,12 +6,11 @@ from mcp.server.fastmcp import FastMCP, Image
 
 from design import Design, Rect, Stack, comb, create, read_job
 from routing import route
-from workflow import Change, normalize, profiles, run_sheet
-import operator_flow
+from profiles import inspect_files, normalize, profiles
 import windows_ui as ui
 
 
-mcp = FastMCP("BitsAssembler", instructions="离线器件设计，单位微米。人工协作每次只提示当前项，等用户明确回复后才调用 operator_reply。")
+mcp = FastMCP("BitsAssembler", instructions="仅操作 BitsAssembler 软件和本地设计文件，尺寸用微米。遇到未识别弹窗时停止并报告。")
 desktop = Lock()
 
 
@@ -54,34 +53,14 @@ def draw_rectangles(design: Design) -> dict:
 
 @mcp.tool()
 def inspect_profiles() -> dict:
-    """只读本机墨水、喷头类型、清洗开关、动作顺序与基底文件名。配置不代表实际装机状态。"""
+    """只读 BitsAssembler 本地墨水配置、波形、清洗选项和基底文件名。"""
     return profiles()
 
 
 @mcp.tool()
-def plan_workflow(job: str, change: Change = "unknown", long_idle: bool = False) -> dict:
-    """为已有 job 生成开机、清洗、校准、逐层核对、收尾作业单。same 同墨、dedicated 专用墨盒、
-    reuse 复用原墨路换墨，unknown 待确认。只生成文件，不执行机器动作。"""
-    return run_sheet(job, change, long_idle)
-
-
-@mcp.tool()
-def operator_start(job: str, long_idle: bool = False) -> dict:
-    """开始逐项人工协作。已有未完成流程则返回当前项，不重置。只记进度，不操作设备。"""
-    return operator_flow.begin(job, long_idle)
-
-
-@mcp.tool()
-def operator_status(job: str | None = None) -> dict:
-    """查询上次停在哪一步，不推进。不填 job 时列出未结束的协作流程。"""
-    return operator_flow.progress(job)
-
-
-@mcp.tool()
-def operator_reply(job: str, token: str, reply: str) -> dict:
-    """仅在用户明确回复本次提示后，原样提交该回复及当前 token。一次只处理一项。
-    不代替用户确认。暂停、异常、取消流程只影响记录，不能停止设备。"""
-    return operator_flow.reply(job, token, reply)
+def inspect_job(job: str) -> dict:
+    """只读对比 job 的设计、原厂器件索引、层文件、墨水配置和软件库副本，不改变当前界面。"""
+    return inspect_files(job)
 
 
 @mcp.tool()
